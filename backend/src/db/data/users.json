@@ -1,0 +1,37 @@
+[
+  {
+    "id": "u_1758783284663",
+    "name": "dipanshu",
+    "email": "dipanshu@gmail.com",
+    "passwordHash": "$2a$10$rmU.MGix2ZDWe3k8RTxmouRvlmErOVcxr8xpfyJ2l39r9B4o8PH0i",
+    "role": "student"
+  },
+  {
+    "id": "u_1758783356689",
+    "name": "sachin",
+    "email": "sachin@gmail.com",
+    "passwordHash": "$2a$10$gyCjZbyoRmKGs.W5ng5/6uBSDr2XheHICdS.p59IH7kB2pZelDf0C",
+    "role": "teacher"
+  },
+  {
+    "id": "u_1758783447939",
+    "name": "dhruv",
+    "email": "dhruv@gmail.com",
+    "passwordHash": "$2a$10$z97WdSSS6JK.NJFJ18OkK.16RJAy9n9tpkx6OdMT0XBY/qPE9M2WS",
+    "role": "student"
+  },
+  {
+    "id": "u_1758904948670",
+    "name": "Dhruv",
+    "email": "dhruvmittal@gmail.com",
+    "passwordHash": "$2a$10$jbJ8fsrDHzCUFyBN63v4qOxF8BzP4p1gJmL04QdYULFOwlVGUYBNS",
+    "role": "student"
+  },
+  {
+    "id": "u_1758905458609",
+    "name": "Ankit Yadav",
+    "email": "Ankityadav@gmail.com",
+    "passwordHash": "$2a$10$JK5WUjYsxQX245IxgNDrzeu71IB69Vi8CS40UzlrCCXiI24N5VFxa",
+    "role": "teacher"
+  }
+]
